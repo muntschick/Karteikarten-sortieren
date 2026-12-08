@@ -28,3 +28,7 @@ Die Datenbank hat folgendes Schema:
 (die Tabelle group_memberships braucht man nur, wenn man rundenvergleich_app.py verwendet und zwei Eingaben derselben Gruppe (einmal Einzel- und einmal Gruppenarbeit) vergleichen möchte)  
 
 Besonders wichtig ist die Variable "proficiency", hierüber wird gesteuert, welche Karten aus der Datenbank angezeigt werden.
+
+## LLM-unterstützte Entwicklung
+Diese Anwendung wurde mit Unterstützung von ChatGPT (OpenAI) entwickelt. Generatives LLM wurde eingesetzt, um die Umsetzung, Verfeinerung und Fehlerbehebung des Quellcodes zu unterstützen.
+Die wissenschaftliche Konzeption, die methodische Gestaltung und die Verantwortung für die endgültige Umsetzung liegen weiterhin beim menschlichen Entwickler.
