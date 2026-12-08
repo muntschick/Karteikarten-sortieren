@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Karteikarten sortieren: A Streamlit-Based Application for CEFR Card Sorting and Analysis"
+authors:
+  - family-names: "Muntschick"
+    given-names: "Elisabeth"
+version: "1.0.0"
+repository-code: "https://github.com/muntschick/Karteikarten-sortieren"
+abstract: >-
+  A Streamlit-based web application for interactive card
+  sorting and classification according to the Common
+  European Framework of Reference for Languages (CEFR).
+  The application supports reading and writing assessment,
+  database-backed data collection, near-real-time analysis,
+  and comparison of classification results across
+  assessment rounds.
+keywords:
+  - CEFR
+  - GER
+  - Card sorting
+  - Language assessment
+  - Language education
+  - Streamlit
+  - Research software
+  - Data visualization
+license: MIT
